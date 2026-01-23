@@ -55,8 +55,14 @@ def binaryToBase64(binaryList):
     return base64Res
 
 # Base64 a ASCII
-def base64ToAscii():
-    return
+def base64ToAscii(base64Text):
+    binario = ''.join(base64ToBinary(base64Text))
+    res = []
+    for n in range(0, len(binario), 8):
+        bloque = binario[n:n+8]
+        if len(bloque) == 8:
+            res.append(bloque)
+    return binaryToAscii(res)
 
 # XOR a Binario
 def xorToBinario():
@@ -71,3 +77,8 @@ print(f"BINARIO A ASCII: {binaryToAscii(res_ascciToBinary)}")
 base64Test="Casa"
 print(f"BASE64 A BINARIO: {base64ToBinary(base64Test)}")
 print(f"BINARIO A BASE64: {binaryToBase64(base64ToBinary(base64Test))}")
+
+base64message = "SGVsbG8sIFdvcmxkIQ"
+print(base64ToAscii(base64message))
+text_string = "".join([chr(value) for value in base64ToAscii(base64message)])
+print(text_string)
