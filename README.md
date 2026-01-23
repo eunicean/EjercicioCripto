@@ -20,6 +20,19 @@ def asciiToBinary(asciiList):
     return binario
 ```
 - Base64 a Binario
+```python
+def base64_a_binario(texto):
+    resultado = ""
+    for c in texto:
+        indice = BASE64.index(c)
+        binario = ""
+        while indice > 0:
+            binario = str(indice % 2) + binario
+            indice //= 2
+        binario = binario.zfill(6)
+        resultado += binario
+    return resultado
+```
 - Binario a Base64
 - Binario a ASCII
 ``` python
