@@ -18,7 +18,7 @@ def asciiToBinary(asciiList):
 ```
 - Base64 a Binario
 ```python
-def base64_a_binario(texto):
+def base64ToBinary(texto):
     resultado = ""
     for c in texto:
         indice = BASE64.index(c)
@@ -31,6 +31,20 @@ def base64_a_binario(texto):
     return resultado
 ```
 - Binario a Base64
+```python
+def binaryToBase64(binaryList):
+    base64Res = ""
+
+    for n in binaryList:
+        num_binario = n[::-1]
+        decimal = 0
+
+        for pos in range(len(num_binario)):
+            decimal += int(num_binario[pos]) * (2**pos)
+        
+        base64Res += BASE64[decimal]
+    return base64Res
+```
 - Binario a ASCII
 ``` python
 def binaryToAscii(binaryList):
