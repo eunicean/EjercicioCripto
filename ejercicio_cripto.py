@@ -72,13 +72,14 @@ def xorToBinario():
 asc = [65,66]
 res_ascciToBinary = asciiToBinary(asc)
 print(f"ASCII A BINARIO : {res_ascciToBinary}")
-print(f"BINARIO A ASCII: {binaryToAscii(res_ascciToBinary)}")
+print(f"BINARIO A ASCII : {binaryToAscii(res_ascciToBinary)}")
 
 base64Test="Casa"
 print(f"BASE64 A BINARIO: {base64ToBinary(base64Test)}")
 print(f"BINARIO A BASE64: {binaryToBase64(base64ToBinary(base64Test))}")
 
-base64message = "SGVsbG8sIFdvcmxkIQ"
-print(base64ToAscii(base64message))
+base64message = "UHVyZSBWYW5pbGxhIENvb2tpZQ"
+print(f"BASE64 A ASCII  : {base64ToAscii(base64message)}")
 text_string = "".join([chr(value) for value in base64ToAscii(base64message)])
-print(text_string)
+print("- Mensaje esperado: Pure Vanilla Cookie")
+print(f"- Mensaje obtenido: {text_string}")

@@ -1,5 +1,6 @@
 # EjercicioCripto
 Ejercicios de Criptografía
+![reference](conversion.png)
 
 - ASCII a Binario
 ``` python
@@ -62,4 +63,14 @@ def binaryToAscii(binaryList):
 ```
 
 - Base64 a ASCII (Binario de por medio)
+```python
+def base64ToAscii(base64Text):
+    binario = ''.join(base64ToBinary(base64Text))
+    res = []
+    for n in range(0, len(binario), 8):
+        bloque = binario[n:n+8]
+        if len(bloque) == 8:
+            res.append(bloque)
+    return binaryToAscii(res)
+```
 - XOR a Binario
