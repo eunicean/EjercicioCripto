@@ -75,3 +75,10 @@ def base64ToAscii(base64Text):
     return binaryToAscii(res)
 ```
 - XOR a Binario
+```python
+def xorBinario(bin1, bin2):
+    resultado = ""
+    for b1, b2 in zip(bin1, bin2):
+        resultado += '0' if b1 == b2 else '1'
+    return resultado
+```
