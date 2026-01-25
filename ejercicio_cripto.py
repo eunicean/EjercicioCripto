@@ -65,8 +65,11 @@ def base64ToAscii(base64Text):
     return binaryToAscii(res)
 
 # XOR a Binario
-def xorToBinario():
-    return
+def xorBinario(bin1, bin2):
+    resultado = ""
+    for b1, b2 in zip(bin1, bin2):
+        resultado += '0' if b1 == b2 else '1'
+    return resultado
 
 
 asc = [65,66]
@@ -83,3 +86,5 @@ print(f"BASE64 A ASCII  : {base64ToAscii(base64message)}")
 text_string = "".join([chr(value) for value in base64ToAscii(base64message)])
 print("- Mensaje esperado: Pure Vanilla Cookie")
 print(f"- Mensaje obtenido: {text_string}")
+
+print(f"APLICANDO XOR A BINARIOS: {xorBinario("10101010", "11001100")}")
