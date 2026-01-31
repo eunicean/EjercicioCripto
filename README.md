@@ -1,6 +1,9 @@
-# EjercicioCripto
-Ejercicios de Criptografía
+# Ejercicios de Criptografía
 
+## Parte 1
+
+
+## Parte 2
 ![reference](conversion.png)
 
 - ASCII a Binario
