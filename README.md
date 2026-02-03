@@ -1,7 +1,7 @@
 # Ejercicios de Criptografía
 
 ## Parte 1
-
+[Investigación de cifrado](Investigacion.pdf)
 
 ## Parte 2
 ![reference](conversion.png)
